@@ -4,7 +4,7 @@
 
 ---
 # mustafatufan.com.tr
-[**`mustafatufan.com.tr`**](https://mustafatufan.com.tr) is my site for very small businesses in Turkey, in Turkish, hosted on GitHub Pages. It sells one thing: a plain static website with a 10-year domain and a Google Maps entry, for one fee. It is one page: the headline on a band at the top, my name and title, two sentences and two buttons, then the fee and what it covers, my references, how to reach me, and a footnote on custom software.
+[**`mustafatufan.com.tr`**](https://mustafatufan.com.tr) is my site for very small businesses in Turkey, in Turkish, hosted on GitHub Pages. It sells one thing: a plain static website with a 5-year domain and a Google Maps entry, for one fee. It is one page: the headline on a band at the top, my name and title, two sentences and two buttons, then the fee and what it covers, my references, how to reach me, and a footnote on custom software.
 
 My resume lives on its own site, [mustafatufan.de](https://mustafatufan.de). This site does not link to it.
 
@@ -22,8 +22,9 @@ The kit is kept outside this repository: `mustafa-tufan-brand-kit/` is in `.giti
 
 ## Tech Stack
 - Plain HTML and CSS
-- No framework, no JavaScript, no build step
-- No external requests: the fonts are served from `fonts/`
+- No framework, no build step
+- One script: the Google Tag Manager tag (`GTM-NX859LDN`) in the head of both pages, which loads from Google and carries the analytics
+- Everything else is served by the site itself, including the fonts in `fonts/`
 
 ## Structure
 | File | Purpose |
@@ -45,7 +46,8 @@ The kit is kept outside this repository: `mustafa-tufan-brand-kit/` is in `.giti
 - Change the footnote: edit the `<p class="mt-note footnote">` at the end of `<main>`.
 - Add a reference: copy one `<li>` inside `<ul class="entries refs">` and put its picture into `img/` (see below). Only the address under a reference is a link, the picture and the lines above it are not. The address is written in lowercase, without "www" and without "https://".
 - The sentence above each picture says where the customer's site stands in a Google search (`<p class="ref-rank">`). Places change: search again before changing the page, and correct the line.
-- Change the phone number: it stands in five places in `index.html`. The two buttons, the two contact rows and the structured data.
+- Change the phone number: it stands in five places in `index.html`. The two buttons, the contact row (the number, which calls, and the word "WhatsApp" after it, which opens WhatsApp) and the structured data.
+- Change or remove the analytics: it is the block marked "Google Tag Manager" at the top of the `<head>` in `index.html` and `404.html`. What it measures is set up in Tag Manager, not here.
 - After changing the page: set `<lastmod>` in `sitemap.xml` to the date, and keep the meta description, the Open Graph description and the structured data in line with what the page shows.
 - Change colours, type or spacing: change them in the brand kit first, then copy its token block and its `bundle.css` to the top of `css/style.css`.
 

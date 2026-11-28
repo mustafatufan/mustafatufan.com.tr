@@ -749,13 +749,20 @@ section > .mt-heading {
 }
 
 /* ---------- Contact ----------
-   The rows of the card. Phone and WhatsApp are the same number, so each of
-   the two rows says after the number what it opens. */
+   The rows of the card. Phone and WhatsApp are one number, so they are one
+   row: the number calls, and after it stands what it reaches. "WhatsApp" in
+   that label opens WhatsApp. Where the row is too narrow for both, the label
+   goes under the number in one piece. */
 
-.mt-contact a {
-	display: inline-flex;
+.contact-line {
+	display: flex;
+	flex-wrap: wrap;
 	align-items: baseline;
-	gap: var(--space-2);
+	column-gap: var(--space-2);
+}
+
+.contact-line .mt-small {
+	white-space: nowrap;
 }
 
 /* ---------- Footnote ----------
